@@ -17,11 +17,6 @@ const userSchema = new Mongoose.Schema({
         type: Number,
         required: true,
     },
-    hobbies: {
-        type: [String],
-        required: true,
-    },  
-    
 }, {timestamps: true});
 
 module.exports = Mongoose.model("User", userSchema);

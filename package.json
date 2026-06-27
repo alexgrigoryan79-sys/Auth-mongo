@@ -2,15 +2,16 @@
   "name": "mongo-basic",
   "version": "1.0.0",
   "description": "",
-  "main": "mongo.server.js",
+  "main": "mongo.auth.server.js",
   "scripts": {
-    "dev": "nodemon mongo.server.js"
+    "dev": "nodemon mongo.auth.server.js"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "type": "commonjs",
   "dependencies": {
+    "bcrypt": "^6.0.0",
     "dotenv": "^17.4.2",
     "express": "^5.2.1",
     "mongoose": "^9.7.2"
